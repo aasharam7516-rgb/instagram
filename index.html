@@ -11,6 +11,11 @@
             padding: 0;
             font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
             -webkit-font-smoothing: antialiased;
+            scrollbar-width: none; /* Firefox */
+        }
+
+        *::-webkit-scrollbar {
+            display: none; /* Chrome, Safari, Android WebView */
         }
 
         body {
@@ -20,6 +25,7 @@
             justify-content: center;
             align-items: flex-start;
             min-height: 100vh;
+            overflow: hidden; /* No page scroll */
         }
 
         .mobile-wrapper {
@@ -39,7 +45,7 @@
             display: flex;
             justify-content: space-between;
             align-items: center;
-            padding: 10px 16px 10px 20px;
+            padding: 8px 16px 8px 20px;
             background-color: #0a0a0a;
             border-bottom: 1px solid #262626;
             flex-shrink: 0;
@@ -48,7 +54,7 @@
 
         .instagram-logo {
             font-family: 'Brush Script MT', 'Segoe Script', 'Apple Chancery', cursive;
-            font-size: 26px;
+            font-size: 25px;
             color: #f5f5f5;
             letter-spacing: 0.5px;
         }
@@ -75,7 +81,8 @@
             display: none;
             flex: 1;
             overflow-y: auto;
-            padding: 16px 20px;
+            -ms-overflow-style: none;
+            padding: 12px 20px;
             animation: fadeSlide 0.25s ease-out;
         }
 
@@ -94,7 +101,7 @@
         /* Bottom bar groups */
         .bottom-bar {
             background-color: #0a0a0a;
-            padding: 10px 16px 12px;
+            padding: 8px 16px 10px;
             border-top: 1px solid #262626;
             display: flex;
             flex-direction: column;
@@ -107,7 +114,7 @@
             width: 100%;
             display: none;
             flex-direction: column;
-            gap: 8px;
+            gap: 6px;
         }
 
         #radio-disabled:checked ~ .mobile-wrapper #bottom-bar-disabled { display: flex; }
@@ -174,9 +181,9 @@
         .signup-link a { color: #6b8afd; text-decoration: none; font-weight: 500; }
 
         /* ================= SCREEN 2: DISABLED ================= */
-        .profile-section { display: flex; flex-direction: column; align-items: center; text-align: center; margin-bottom: 18px; }
+        .profile-section { display: flex; flex-direction: column; align-items: center; text-align: center; margin-bottom: 14px; }
         .avatar-wrapper {
-            width: 88px; height: 88px; border-radius: 50%; margin-bottom: 14px;
+            width: 78px; height: 78px; border-radius: 50%; margin-bottom: 12px;
             overflow: hidden; background-color: #d8d8d8; position: relative;
             display: flex; align-items: center; justify-content: center;
         }
@@ -195,174 +202,174 @@
         }
         .avatar-img.loaded { display: block; }
 
-        .main-title { font-size: 22px; font-weight: 700; margin-bottom: 8px; line-height: 1.2; }
-        .sub-title { font-size: 15px; color: #f0f0f0; margin-bottom: 6px; line-height: 1.35; }
+        .main-title { font-size: 20px; font-weight: 700; margin-bottom: 6px; line-height: 1.2; }
+        .sub-title { font-size: 14px; color: #f0f0f0; margin-bottom: 4px; line-height: 1.3; }
         .username-text { display: block; margin-top: 2px; font-weight: 500; }
-        .date-text { font-size: 13px; color: #a8a8a8; }
-        .info-section { margin-bottom: 16px; }
-        .section-heading { font-size: 16px; font-weight: 700; margin-bottom: 6px; }
-        .section-text { font-size: 14.5px; line-height: 1.4; color: #e8e8e8; margin-bottom: 10px; }
+        .date-text { font-size: 12.5px; color: #a8a8a8; }
+        .info-section { margin-bottom: 12px; }
+        .section-heading { font-size: 15px; font-weight: 700; margin-bottom: 4px; }
+        .section-text { font-size: 13.5px; line-height: 1.38; color: #e8e8e8; margin-bottom: 8px; }
         .section-text:last-child { margin-bottom: 0; }
         .rule-link {
-            display: flex; align-items: center; gap: 12px; margin-top: 8px;
-            margin-left: 6px; color: #f0f0f0; font-size: 14.5px;
+            display: flex; align-items: center; gap: 10px; margin-top: 6px;
+            margin-left: 6px; color: #f0f0f0; font-size: 13.5px;
         }
-        .rule-link svg { width: 22px; height: 22px; stroke: #f0f0f0; fill: none; stroke-width: 1.8; }
+        .rule-link svg { width: 20px; height: 20px; stroke: #f0f0f0; fill: none; stroke-width: 1.8; }
         .blue-link { color: #6b8afd; text-decoration: none; }
 
         /* ================= SCREEN 3: RECOVERY PROGRESS ================= */
-        .recovery-header { text-align: center; margin-bottom: 12px; }
+        .recovery-header { text-align: center; margin-bottom: 8px; }
         .recovery-icon {
-            width: 46px; height: 46px; border-radius: 50%; background-color: #1a1a1a;
-            border: 1px solid #333; margin: 0 auto 8px; display: flex;
+            width: 40px; height: 40px; border-radius: 50%; background-color: #1a1a1a;
+            border: 1px solid #333; margin: 0 auto 6px; display: flex;
             align-items: center; justify-content: center;
         }
-        .recovery-icon svg { width: 22px; height: 22px; stroke: #6b8afd; fill: none; stroke-width: 2; }
-        .recovery-title { font-size: 20px; font-weight: 700; margin-bottom: 4px; }
-        .recovery-subtitle { font-size: 13px; color: #a8a8a8; }
+        .recovery-icon svg { width: 20px; height: 20px; stroke: #6b8afd; fill: none; stroke-width: 2; }
+        .recovery-title { font-size: 18px; font-weight: 700; margin-bottom: 2px; }
+        .recovery-subtitle { font-size: 12px; color: #a8a8a8; }
 
         .verification-banner {
             background: linear-gradient(135deg, #141a3a, #1a1a2e);
-            border: 1px solid #2a3a8a; border-radius: 12px; padding: 12px;
-            margin-bottom: 12px; display: flex; align-items: flex-start; gap: 10px;
+            border: 1px solid #2a3a8a; border-radius: 10px; padding: 10px;
+            margin-bottom: 10px; display: flex; align-items: flex-start; gap: 8px;
         }
-        .blue-tick-icon { width: 24px; height: 24px; flex-shrink: 0; }
+        .blue-tick-icon { width: 22px; height: 22px; flex-shrink: 0; }
         .blue-tick-icon svg { width: 100%; height: 100%; fill: #1d9bf0; }
         .verification-content { flex: 1; }
-        .verification-title { font-size: 14px; font-weight: 700; margin-bottom: 2px; }
-        .verification-desc { font-size: 12px; color: #b0b8e0; line-height: 1.35; }
-        .verification-fee { margin-top: 4px; font-size: 13px; font-weight: 700; color: #1d9bf0; }
+        .verification-title { font-size: 13px; font-weight: 700; margin-bottom: 2px; }
+        .verification-desc { font-size: 11.5px; color: #b0b8e0; line-height: 1.3; }
+        .verification-fee { margin-top: 2px; font-size: 12.5px; font-weight: 700; color: #1d9bf0; }
 
-        .progress-container { margin-bottom: 12px; }
-        .progress-labels { display: flex; justify-content: space-between; font-size: 12px; color: #a8a8a8; margin-bottom: 5px; }
-        .progress-bar-bg { width: 100%; height: 6px; background-color: #262626; border-radius: 10px; overflow: hidden; }
-        .progress-bar-fill { width: 50%; height: 100%; background-color: #4d5bf9; border-radius: 10px; transition: width 0.6s ease; }
+        .progress-container { margin-bottom: 10px; }
+        .progress-labels { display: flex; justify-content: space-between; font-size: 11.5px; color: #a8a8a8; margin-bottom: 4px; }
+        .progress-bar-bg { width: 100%; height: 5px; background-color: #262626; border-radius: 10px; overflow: hidden; }
+        .progress-bar-fill { width: 50%; height: 100%; background-color: #4d5bf9; border-radius: 10px; }
 
-        .steps-list { list-style: none; margin-bottom: 12px; }
-        .step-item { display: flex; align-items: flex-start; gap: 10px; padding: 7px 0; border-bottom: 1px solid #262626; }
+        .steps-list { list-style: none; margin-bottom: 10px; }
+        .step-item { display: flex; align-items: flex-start; gap: 8px; padding: 5px 0; border-bottom: 1px solid #262626; }
         .step-item:last-child { border-bottom: none; }
         .step-status {
-            width: 20px; height: 20px; border-radius: 50%; flex-shrink: 0;
+            width: 18px; height: 18px; border-radius: 50%; flex-shrink: 0;
             display: flex; align-items: center; justify-content: center; margin-top: 1px;
         }
         .step-status.done { background-color: #4d5bf9; }
         .step-status.active { border: 2px solid #4d5bf9; }
         .step-status.pending { border: 2px solid #444; }
-        .step-status svg { width: 12px; height: 12px; stroke: #ffffff; fill: none; stroke-width: 3; }
+        .step-status svg { width: 10px; height: 10px; stroke: #ffffff; fill: none; stroke-width: 3; }
         .step-content { flex: 1; }
-        .step-title { font-size: 13.5px; font-weight: 600; margin-bottom: 2px; }
-        .step-desc { font-size: 12px; color: #a8a8a8; }
-        .step-badge { font-size: 10px; font-weight: 600; padding: 2px 6px; border-radius: 5px; text-transform: uppercase; }
+        .step-title { font-size: 13px; font-weight: 600; margin-bottom: 1px; }
+        .step-desc { font-size: 11.5px; color: #a8a8a8; }
+        .step-badge { font-size: 9.5px; font-weight: 600; padding: 2px 5px; border-radius: 4px; text-transform: uppercase; }
         .badge-done { background-color: rgba(77, 91, 249, 0.15); color: #6b8afd; }
         .badge-active { background-color: rgba(255, 193, 7, 0.15); color: #ffc107; }
         .badge-pending { background-color: #1a1a1a; color: #777; }
 
-        .info-box { background-color: #141414; border: 1px solid #262626; border-radius: 10px; padding: 10px 12px; }
-        .info-box-title { font-size: 13px; font-weight: 600; margin-bottom: 3px; }
-        .info-box-text { font-size: 12px; color: #a8a8a8; line-height: 1.4; }
+        .info-box { background-color: #141414; border: 1px solid #262626; border-radius: 8px; padding: 8px 10px; }
+        .info-box-title { font-size: 12.5px; font-weight: 600; margin-bottom: 2px; }
+        .info-box-text { font-size: 11.5px; color: #a8a8a8; line-height: 1.35; }
 
         /* ================= SCREEN 4 & 5: UPI PAYMENT ================= */
-        .payment-header { text-align: center; margin-bottom: 10px; }
-        .payment-title { font-size: 19px; font-weight: 700; margin-bottom: 3px; }
-        .payment-subtitle { font-size: 13px; color: #a8a8a8; }
+        .payment-header { text-align: center; margin-bottom: 8px; }
+        .payment-title { font-size: 18px; font-weight: 700; margin-bottom: 2px; }
+        .payment-subtitle { font-size: 12.5px; color: #a8a8a8; }
         .amount-card {
-            background-color: #141414; border: 1px solid #262626; border-radius: 12px;
-            padding: 10px; text-align: center; margin-bottom: 10px;
+            background-color: #141414; border: 1px solid #262626; border-radius: 10px;
+            padding: 8px; text-align: center; margin-bottom: 8px;
         }
-        .amount-label { font-size: 11px; color: #a8a8a8; text-transform: uppercase; letter-spacing: 0.6px; }
-        .amount-value { font-size: 28px; font-weight: 800; margin: 2px 0; }
-        .amount-purpose { font-size: 12px; color: #1d9bf0; font-weight: 500; }
+        .amount-label { font-size: 10.5px; color: #a8a8a8; text-transform: uppercase; letter-spacing: 0.6px; }
+        .amount-value { font-size: 24px; font-weight: 800; margin: 1px 0; }
+        .amount-purpose { font-size: 11.5px; color: #1d9bf0; font-weight: 500; }
 
         .qr-container {
-            background-color: #ffffff; border-radius: 12px; padding: 8px;
-            width: 176px; height: 176px; margin: 0 auto 10px; display: flex;
+            background-color: #ffffff; border-radius: 12px; padding: 6px;
+            width: 160px; height: 160px; margin: 0 auto 8px; display: flex;
             align-items: center; justify-content: center;
         }
-        .qr-image { width: 100%; height: 100%; object-fit: contain; display: block; transition: opacity 0.2s; }
+        .qr-image { width: 100%; height: 100%; object-fit: contain; display: block; }
 
-        .payment-note { font-size: 12px; color: #a8a8a8; line-height: 1.35; text-align: center; margin-bottom: 8px; }
+        .payment-note { font-size: 11.5px; color: #a8a8a8; line-height: 1.3; text-align: center; margin-bottom: 6px; }
 
         .open-upi-btn {
             display: block; width: 100%; text-align: center; background-color: #1a1a1a;
-            color: #6b8afd; border: 1px solid #2a3a8a; border-radius: 8px; padding: 10px;
-            font-size: 13px; font-weight: 600; text-decoration: none; margin-bottom: 8px;
+            color: #6b8afd; border: 1px solid #2a3a8a; border-radius: 8px; padding: 9px;
+            font-size: 13px; font-weight: 600; text-decoration: none; margin-bottom: 6px;
         }
 
         .change-upi-btn {
             display: block; width: 100%; text-align: center; background: transparent;
-            color: #6b8afd; border: none; padding: 6px; font-size: 12px;
+            color: #6b8afd; border: none; padding: 4px; font-size: 12px;
             font-weight: 500; cursor: pointer; text-decoration: underline;
         }
 
         /* ================= SCREEN 5: PASSWORD GENERATOR ================= */
-        .password-header { text-align: center; margin-bottom: 10px; }
+        .password-header { text-align: center; margin-bottom: 8px; }
         .password-icon {
-            width: 44px; height: 44px; border-radius: 50%; background-color: #1a1a1a;
-            border: 1px solid #333; margin: 0 auto 8px; display: flex;
+            width: 38px; height: 38px; border-radius: 50%; background-color: #1a1a1a;
+            border: 1px solid #333; margin: 0 auto 6px; display: flex;
             align-items: center; justify-content: center;
         }
-        .password-icon svg { width: 22px; height: 22px; stroke: #6b8afd; fill: none; stroke-width: 2; }
-        .password-title { font-size: 19px; font-weight: 700; margin-bottom: 3px; }
-        .password-subtitle { font-size: 13px; color: #a8a8a8; }
+        .password-icon svg { width: 20px; height: 20px; stroke: #6b8afd; fill: none; stroke-width: 2; }
+        .password-title { font-size: 18px; font-weight: 700; margin-bottom: 2px; }
+        .password-subtitle { font-size: 12px; color: #a8a8a8; }
 
         .generated-box {
-            background-color: #141414; border: 1px solid #262626; border-radius: 12px;
-            padding: 10px; margin-bottom: 10px; text-align: center;
+            background-color: #141414; border: 1px solid #262626; border-radius: 10px;
+            padding: 8px; margin-bottom: 8px; text-align: center;
         }
-        .generated-label { font-size: 11px; color: #a8a8a8; text-transform: uppercase; letter-spacing: 0.6px; margin-bottom: 6px; }
+        .generated-label { font-size: 10.5px; color: #a8a8a8; text-transform: uppercase; letter-spacing: 0.6px; margin-bottom: 4px; }
         .generated-password {
-            font-family: 'Courier New', Courier, monospace; font-size: 18px; font-weight: 700;
-            color: #6b8afd; letter-spacing: 1.2px; padding: 8px; background-color: #0b0b0b;
+            font-family: 'Courier New', Courier, monospace; font-size: 16px; font-weight: 700;
+            color: #6b8afd; letter-spacing: 1px; padding: 6px; background-color: #0b0b0b;
             border: 1px dashed #333; border-radius: 6px; word-break: break-all;
         }
-        .strength-meter { display: flex; gap: 4px; margin-top: 8px; }
+        .strength-meter { display: flex; gap: 4px; margin-top: 6px; }
         .strength-bar { flex: 1; height: 4px; background-color: #262626; border-radius: 2px; }
         .strength-bar.strong { background-color: #22c55e; }
-        .strength-label { font-size: 11px; color: #22c55e; margin-top: 4px; font-weight: 600; }
+        .strength-label { font-size: 10.5px; color: #22c55e; margin-top: 3px; font-weight: 600; }
 
         .copy-password-btn {
             display: block; width: 100%; text-align: center; background-color: #1a1a1a;
-            color: #ffffff; border: 1px solid #333; border-radius: 8px; padding: 9px;
-            font-size: 13px; font-weight: 600; cursor: pointer; margin-top: 8px; user-select: none;
+            color: #ffffff; border: 1px solid #333; border-radius: 8px; padding: 7px;
+            font-size: 12.5px; font-weight: 600; cursor: pointer; margin-top: 6px; user-select: none;
         }
 
         .upi-charge-card {
-            background-color: #141414; border: 1px solid #2a3a8a; border-radius: 12px;
-            padding: 10px; text-align: center;
+            background-color: #141414; border: 1px solid #2a3a8a; border-radius: 10px;
+            padding: 8px; text-align: center;
         }
-        .upi-charge-title { font-size: 14px; font-weight: 700; color: #ffc107; margin-bottom: 3px; }
-        .upi-charge-desc { font-size: 11.5px; color: #a8a8a8; margin-bottom: 6px; }
-        .upi-charge-amount { font-size: 24px; font-weight: 800; color: #1d9bf0; margin-bottom: 6px; }
+        .upi-charge-title { font-size: 13px; font-weight: 700; color: #ffc107; margin-bottom: 2px; }
+        .upi-charge-desc { font-size: 11px; color: #a8a8a8; margin-bottom: 4px; }
+        .upi-charge-amount { font-size: 22px; font-weight: 800; color: #1d9bf0; margin-bottom: 4px; }
         .mini-qr-container {
-            background-color: #ffffff; border-radius: 10px; padding: 6px;
-            width: 136px; height: 136px; margin: 0 auto 8px; display: flex;
+            background-color: #ffffff; border-radius: 10px; padding: 5px;
+            width: 124px; height: 124px; margin: 0 auto 6px; display: flex;
             align-items: center; justify-content: center;
         }
 
         /* ================= SCREEN 6: SUCCESS ================= */
-        #success-screen { text-align: center; padding-top: 28px; }
+        #success-screen { text-align: center; padding-top: 22px; }
         .success-icon {
-            width: 64px; height: 64px; border-radius: 50%;
+            width: 58px; height: 58px; border-radius: 50%;
             background-color: rgba(29, 155, 240, 0.15); border: 2px solid #1d9bf0;
-            margin: 0 auto 14px; display: flex; align-items: center; justify-content: center;
+            margin: 0 auto 12px; display: flex; align-items: center; justify-content: center;
         }
-        .success-icon svg { width: 32px; height: 32px; stroke: #1d9bf0; fill: none; stroke-width: 2.5; }
-        .success-title { font-size: 20px; font-weight: 700; margin-bottom: 8px; }
-        .success-desc { font-size: 14px; color: #a8a8a8; line-height: 1.45; margin-bottom: 18px; }
+        .success-icon svg { width: 28px; height: 28px; stroke: #1d9bf0; fill: none; stroke-width: 2.5; }
+        .success-title { font-size: 19px; font-weight: 700; margin-bottom: 6px; }
+        .success-desc { font-size: 13px; color: #a8a8a8; line-height: 1.4; margin-bottom: 14px; }
 
         .verified-badge-card {
-            background-color: #141414; border: 1px solid #262626; border-radius: 12px;
-            padding: 12px; display: flex; align-items: center; gap: 10px; text-align: left; margin-bottom: 12px;
+            background-color: #141414; border: 1px solid #262626; border-radius: 10px;
+            padding: 10px; display: flex; align-items: center; gap: 8px; text-align: left; margin-bottom: 10px;
         }
-        .verified-badge-card svg { width: 28px; height: 28px; fill: #1d9bf0; flex-shrink: 0; }
-        .verified-title { font-size: 14px; font-weight: 700; margin-bottom: 2px; }
-        .verified-desc { font-size: 12px; color: #a8a8a8; }
+        .verified-badge-card svg { width: 26px; height: 26px; fill: #1d9bf0; flex-shrink: 0; }
+        .verified-title { font-size: 13px; font-weight: 700; margin-bottom: 1px; }
+        .verified-desc { font-size: 11.5px; color: #a8a8a8; }
 
         .txn-box {
-            background-color: #141414; border: 1px solid #262626; border-radius: 10px;
-            padding: 10px; font-size: 12px; color: #a8a8a8; margin-bottom: 10px;
+            background-color: #141414; border: 1px solid #262626; border-radius: 8px;
+            padding: 8px; font-size: 11.5px; color: #a8a8a8; margin-bottom: 8px;
         }
-        .txn-id { color: #ffffff; font-weight: 600; display: block; margin-top: 2px; letter-spacing: 0.5px; }
+        .txn-id { color: #ffffff; font-weight: 600; display: block; margin-top: 1px; letter-spacing: 0.4px; }
 
         /* ================= UPI SETUP MODAL POPUP ================= */
         .modal-overlay {
@@ -375,94 +382,61 @@
             justify-content: center;
             padding: 20px;
         }
-
-        .modal-overlay.active {
-            display: flex;
-        }
+        .modal-overlay.active { display: flex; }
 
         .modal-box {
             background-color: #141414;
             border: 1px solid #333;
             border-radius: 16px;
-            padding: 20px;
+            padding: 18px;
             width: 100%;
-            max-width: 340px;
+            max-width: 320px;
             text-align: center;
             animation: fadeSlide 0.2s ease-out;
         }
-
-        .modal-title {
-            font-size: 18px;
-            font-weight: 700;
-            margin-bottom: 6px;
-        }
-
-        .modal-desc {
-            font-size: 13px;
-            color: #a8a8a8;
-            line-height: 1.4;
-            margin-bottom: 14px;
-        }
+        .modal-title { font-size: 17px; font-weight: 700; margin-bottom: 5px; }
+        .modal-desc { font-size: 12.5px; color: #a8a8a8; line-height: 1.35; margin-bottom: 12px; }
 
         .modal-input {
             width: 100%;
             background-color: #0b0b0b;
             border: 1px solid #333;
             border-radius: 8px;
-            padding: 12px 14px;
+            padding: 11px 12px;
             font-size: 14px;
             color: #ffffff;
             outline: none;
-            margin-bottom: 6px;
+            margin-bottom: 5px;
         }
         .modal-input:focus { border-color: #6b8afd; }
         .modal-input.invalid { border-color: #ff4d4d; }
 
         .modal-error {
-            font-size: 12px;
+            font-size: 11.5px;
             color: #ff4d4d;
-            margin-bottom: 8px;
+            margin-bottom: 6px;
             display: none;
             text-align: left;
         }
-
-        .modal-actions {
-            display: flex;
-            gap: 10px;
-            margin-top: 8px;
-        }
-
+        .modal-actions { display: flex; gap: 8px; margin-top: 6px; }
         .modal-btn {
-            flex: 1;
-            padding: 12px;
-            border-radius: 10px;
-            font-size: 14px;
-            font-weight: 600;
-            cursor: pointer;
-            border: none;
+            flex: 1; padding: 10px; border-radius: 8px;
+            font-size: 13px; font-weight: 600; cursor: pointer; border: none;
         }
-
-        .modal-btn-primary {
-            background-color: #4d5bf9;
-            color: #ffffff;
-        }
-
-        .modal-btn-secondary {
-            background-color: #262626;
-            color: #ffffff;
-        }
+        .modal-btn-primary { background-color: #4d5bf9; color: #ffffff; }
+        .modal-btn-secondary { background-color: #262626; color: #ffffff; }
 
         /* Toast */
         .toast {
             position: absolute;
-            bottom: 90px;
+            bottom: 80px;
             left: 50%;
             transform: translateX(-50%) translateY(20px);
             background-color: #262626;
             color: #ffffff;
-            padding: 8px 16px;
+            padding: 7px 14px;
             border-radius: 20px;
-            font-size: 13px;
+            font-size: 12.5px;
             font-weight: 500;
             opacity: 0;
             pointer-events: none;
@@ -475,14 +449,14 @@
         /* Buttons */
         .logout-btn {
             display: block; width: 100%; text-align: center; background-color: #4d5bf9;
-            color: #ffffff; border: none; border-radius: 10px; padding: 12px;
-            font-size: 15px; font-weight: 600; cursor: pointer; user-select: none;
+            color: #ffffff; border: none; border-radius: 10px; padding: 11px;
+            font-size: 14.5px; font-weight: 600; cursor: pointer; user-select: none;
             transition: transform 0.1s;
         }
         .secondary-btn {
             display: block; width: 100%; text-align: center; background-color: #1a1a1a;
-            color: #ffffff; border: 1px solid #333; border-radius: 10px; padding: 12px;
-            font-size: 15px; font-weight: 600; cursor: pointer; user-select: none;
+            color: #ffffff; border: 1px solid #333; border-radius: 10px; padding: 11px;
+            font-size: 14.5px; font-weight: 600; cursor: pointer; user-select: none;
             transition: transform 0.1s;
         }
     </style>
@@ -588,7 +562,7 @@
 
         <section class="info-section" style="margin-bottom: 0;">
             <h2 class="section-heading">More information</h2>
-            <div class="rule-link" style="margin-left: 0; margin-top: 8px;">
+            <div class="rule-link" style="margin-left: 0; margin-top: 6px;">
                 <svg viewBox="0 0 24 24">
                     <circle cx="12" cy="12" r="8"></circle>
                     <path d="M9 10a3 3 0 1 1 4.5 2.5c-.8.5-1.5 1-1.5 2"></path>
@@ -966,7 +940,6 @@
         showToast('UPI ID saved & QR generated');
     }
 
-    // Auto-open UPI setup popup when user clicks "Pay ₹699 for Verification"
     const pay699Trigger = document.getElementById('pay-699-trigger');
     pay699Trigger.addEventListener('click', function() {
         if (!currentUpiId) {
@@ -976,7 +949,6 @@
         }
     });
 
-    // Initialize empty QR
     qr699.src = generateQrUrl('', '699');
     qr499.src = generateQrUrl('', '499');
 
